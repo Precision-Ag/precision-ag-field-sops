@@ -1,0 +1,6 @@
+# Local-only helpers for /ingest. NOT used by the Cloudflare build (that reads /requirements.txt).
+mammoth==1.9.0
+markdownify==0.14.1
+pymupdf==1.25.3
+python-pptx==1.0.2
+python-docx==1.1.2   # only used by the self-test
